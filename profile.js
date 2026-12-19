@@ -12,9 +12,9 @@ const profile = {
       role:['商务拓展经理','Business Development Manager'],
       intro:['负责土耳其光伏切片设备、耗材及工厂代运营业务。驻场走访客户，协调采购、技术和生产团队，推进报价、签约与交付。','I manage key accounts in Türkiye for solar wafer slicing equipment, consumables and factory operations services. I visit customers on site and coordinate quotes, contracts and delivery with teams in China.'],
       points:[
-        ['Kalyon','Kalyon','走访生产、采购与技术团队后，提出以代运营改善切片良率和产能。推动双方签署协议，约定良率达标后由高测供应指定耗材。','Proposed a plan to improve wafer yield and throughput. Helped secure an agreement that ties consumables purchases to a production yield target.'],
-        ['CW','CW','在安塔利亚协调客户、中方运营团队和国内工厂，确认技术协议、付款条件及 CE 认证要求，促成 4 台切片机及配套自动化改造订单。','Coordinated technical specifications, payment terms and CE requirements in Antalya, helping secure an order for four slicing machines and automation upgrades.'],
-        ['Tesla','Tesla','全程用英语接待来华考察的采购人员、工程师和项目经理，协调培训人数与设备交期，回应延期风险，推动设备订单签署。','Hosted Tesla buyers, engineers and project managers in English at a factory in China. Clarified training needs, delivery dates and schedule risks to help advance the order.']
+        ["Kalyon｜耗材业务拓展","Kalyon · Consumables supply","多次走访客户生产、采购及技术负责人，将谈判重点从耗材单价转向切片良率与产能，提出并推动签署切片厂代运营协议。双方约定以 <strong>2 个月内将切片良率提升至 96%</strong> 为目标，达标后客户向高测采购指定耗材，期限为 <strong>12 个月</strong>。","Shifted negotiations from unit price to wafer yield and throughput. Proposed and helped secure an operating agreement under which Kalyon will buy specified consumables from Gaoce for <strong>12 months</strong> if wafer yield reaches <strong>96% within two months</strong>."],
+        ["CW｜紧急设备订单签约","CW · Equipment order","驻场土耳其安塔利亚，协调客户与中方代运营团队确认技术协议、付款条款及 CE 认证要求，促成 <strong>4 台切片机及配套自动化改造订单，合同总额约 200 万美元</strong>。与国内工厂评估提前备料方案，跟进组装和调试进度，及时向客户更新交期。","Helped secure an order worth <strong>approximately US$2 million</strong> for <strong>four wafer slicing machines and automation upgrades</strong>. In Antalya, Türkiye, agreed on specifications, payment terms and CE requirements with CW and its operator. Reviewed early sourcing options and tracked production in China to keep CW informed of delivery dates."],
+        ["Tesla｜美国光伏设备项目","Tesla · U.S. solar equipment project","全程用英语陪同 Tesla 采购人员、工程师及项目经理考察中国工厂，协调内部技术、生产及培训团队确认来华培训人数和设备交期，回应客户对延期风险的关切，推动设备订单签署。","Hosted Tesla buyers, engineers and project managers at a factory in China, leading the visit in English. Confirmed trainee numbers and delivery dates with internal teams and addressed potential delays to move the order toward signing."]
       ]
     },
     {
@@ -59,7 +59,7 @@ const profile = {
       story:[
         ['高测耗材的报价偏高，常规送样很难说服客户更换供应商。要推进合作，得先弄清楚工厂最希望解决什么问题。','Our consumables carried a price premium. Product samples alone gave the customer little reason to switch suppliers. I needed to understand where the plant was losing value.'],
         ['我多次拜访生产、采购和技术负责人。采购关心单价，生产团队关心每批合格硅片的数量和产线效率。高测也有运营切片厂的经验，我据此提出代运营方案，与客户确认良率和产能指标。','I met the production, purchasing and technical leads. Purchasing focused on unit price, while the plant needed more usable wafers and better throughput. I proposed drawing on Gaoce’s plant operations experience and worked with the customer to define the production targets.'],
-        ['双方签署代运营协议，约定在良率达到目标后，客户向高测采购指定耗材。客户可以先验证生产改善，再履行采购承诺。','The two sides signed an operating agreement. The customer committed to buying specified consumables from Gaoce once the agreed yield target was met.']
+        ["双方签署切片厂代运营协议，约定以 2 个月内将切片良率提升至 96% 为目标。达标后，Kalyon 将向高测采购指定耗材，为期 12 个月。","We signed a plant operations agreement with a target of 96% wafer yield within two months. If we meet that target, Kalyon will purchase specified consumables from Gaoce for 12 months."]
       ]
     },
     {
@@ -68,7 +68,7 @@ const profile = {
       story:[
         ['客户急需 4 台切片机和配套自动化改造。技术协议、付款条件和 CE 认证要求都影响排期，现场运营团队也需要参与确认。','The customer needed four wafer slicing machines and automation upgrades on short notice. Specifications, payment terms and CE requirements all affected the timeline. The on-site operator also had a say.'],
         ['我在土耳其安塔利亚驻场，协调客户与中方运营团队确认技术和商务条款。同时跨时区对接国内工厂，评估能否提前采购关键物料，逐项核对组装与调试节点。','In Antalya, I worked through the terms with the customer and its Chinese operating partner. Across time zones, I checked whether our factory in China could order key materials early and reviewed assembly and testing dates.'],
-        ['我协助促成了 4 台设备和配套改造订单，并依据国内工厂的生产计划持续向客户更新交期。','I helped secure the order for four machines and the automation work, then kept the customer informed as production plans evolved.']
+        ["我协助促成了 4 台切片机及配套自动化改造订单，合同总额约 200 万美元。此后，我跟进国内工厂的组装和调试进度，及时向 CW 更新交期。","I helped secure an order worth approximately US$2 million for four wafer slicing machines and automation upgrades. I then tracked assembly and testing at our factory in China and kept CW informed of delivery dates."]
       ]
     },
     {
