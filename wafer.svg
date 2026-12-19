@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="480" height="360" viewBox="0 0 480 360">
+ <defs>
+  <pattern id="lines" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M0 0V5" stroke="#284839" stroke-width="1" opacity=".52"/></pattern>
+  <pattern id="grid" width="29" height="29" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#284839" opacity=".21"/></pattern>
+  <linearGradient id="metal" x1="0" x2=".9" y1="0" y2="1"><stop stop-color="#f4f8e9"/><stop offset=".36" stop-color="#b6cbba"/><stop offset=".4" stop-color="#f4f8e9"/><stop offset=".65" stop-color="#b6cbba"/><stop offset="1" stop-color="#709482"/></linearGradient>
+ </defs>
+ <path d="M0 0H480V360H0Z" fill="url(#grid)"/>
+ <g stroke="#284839" fill="none" stroke-width=".85" opacity=".55"><path d="M65 276H415M65 86H415M113 45V321M366 45V321" stroke-dasharray="4 5"/><path d="M107 86h12m-6-6v12m247-6h12m-6-6v12M107 276h12m-6-6v12m247-6h12m-6-6v12"/></g>
+ <g stroke="#284839" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" fill="#b6cbba">
+<defs>
+ <g id="slab"><path d="M139 128l11-3 109 61 8 14v110l-3 7-8 3-111-60-6-14Z" fill="#709482"/>
+ <path d="M142 128l10 3 102 56 10 13v110l-8 8-108-60-9-14V137Z" fill="url(#metal)"/>
+ <path d="M153 140l94 53 10 12v99l-5 3-99-54-8-12v-96Z" fill="none" stroke-width=".85"/></g>
+</defs>
+<g transform="translate(-24 -12)">
+ <path d="M134 271 307 200 428 262 264 336Z" fill="url(#lines)" stroke="none"/>
+ <use xlink:href="#slab" x="0" y="0.0"/><use xlink:href="#slab" x="5" y="-2.1"/><use xlink:href="#slab" x="10" y="-4.2"/><use xlink:href="#slab" x="15" y="-6.3"/><use xlink:href="#slab" x="20" y="-8.4"/><use xlink:href="#slab" x="25" y="-10.5"/><use xlink:href="#slab" x="30" y="-12.6"/><use xlink:href="#slab" x="35" y="-14.7"/><use xlink:href="#slab" x="40" y="-16.8"/><use xlink:href="#slab" x="45" y="-18.9"/><use xlink:href="#slab" x="65" y="-27.3"/><use xlink:href="#slab" x="85" y="-35.7"/><use xlink:href="#slab" x="105" y="-44.1"/><use xlink:href="#slab" x="125" y="-52.5"/><use xlink:href="#slab" x="145" y="-60.9"/>
+ <g transform="translate(145 -61)">
+ <path d="M142 128l10 3 102 56 10 13v110l-8 8-108-60-9-14V137Z" fill="url(#metal)"/>
+ <path d="M153 140l94 53 10 12v99l-5 3-99-54-8-12v-96Z" fill="none" stroke-width="1"/>
+ <path d="M159 244v-92l87 49v94Z" stroke-width=".75" stroke-dasharray="4 4" fill="none"/>
+ </g>
+ <path d="M353 151l47-62h42M171 203l-63 14H62" fill="none" stroke-width="1.2"/>
+ <circle cx="353" cy="151" r="4" fill="#284839"/><circle cx="171" cy="203" r="3" fill="#284839"/>
+ <path d="M154 107l126-53m-129 49 6 8m120-61 6 8" fill="none" stroke-width="1.4"/>
+</g></g></svg>
